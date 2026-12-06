@@ -1,6 +1,3 @@
-import { BrainCircuit } from 'lucide-react';
-import "bootstrap-icons/font/bootstrap-icons.css";
-
 import Brand from "../ui/Brand";
 import SocialLink from "../ui/SocialLink";
 
@@ -17,10 +14,29 @@ function Footer() {
                     </p>
 
                     <div className="flex items-center gap-3 mt-4">
-                        <SocialLink href="#" label="Instagram" icon="bi-instagram" />
-                        <SocialLink href="#" label="TikTok" icon="bi-tiktok" />
-                        <SocialLink href="#" label="X" icon="bi-twitter-x" />
-                        <SocialLink href="#" label="YouTube" icon="bi-youtube" />
+                        <SocialLink
+                            href="https://www.instagram.com/holbertonfrance/"
+                            label="Instagram"
+                            icon="bi-instagram"
+                        />
+
+                        <SocialLink
+                            href="https://www.tiktok.com/@holbertonfrance"
+                            label="TikTok"
+                            icon="bi-tiktok"
+                        />
+
+                        <SocialLink
+                            href="https://twitter.com/holbertonfra"
+                            label="X"
+                            icon="bi-twitter-x"
+                        />
+
+                        <SocialLink
+                            href="https://www.youtube.com/@HolbertonFrance"
+                            label="YouTube"
+                            icon="bi-youtube"
+                        />
                     </div>
                 </div>
 
@@ -40,10 +56,31 @@ function Footer() {
                     <h3 className="font-semibold mb-4">Holberton School</h3>
 
                     <ul className="flex flex-col gap-2 text-sm text-slate-400">
-                        <li><a href="#" target="_blank" rel="noopener noreferrer">About</a></li>
-                        <li><a href="#" target="_blank" rel="noopener noreferrer">Methodology</a></li>
-                        <li><a href="#" target="_blank" rel="noopener noreferrer">Story</a></li>
-                        <li><a href="#" target="_blank" rel="noopener noreferrer">Agenda</a></li>
+                        <li>
+                            <a
+                                href="https://www.holbertonschool.fr/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="About Holberton School"
+                            >
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.holbertonschool.fr/methodologie" target="_blank" rel="noopener noreferrer">
+                                Methodology
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.holbertonschool.fr/a-propos" target="_blank" rel="noopener noreferrer">
+                                Story
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.holbertonschool.fr/agenda" target="_blank" rel="noopener noreferrer">
+                                Agenda
+                            </a>
+                        </li>
                     </ul>
                 </div>
 
@@ -51,10 +88,35 @@ function Footer() {
                     <h3 className="font-semibold mb-4">Curriculum</h3>
 
                     <ul className="flex flex-col gap-2 text-sm text-slate-400">
-                        <li><a href="#" target="_blank" rel="noopener noreferrer">Bachelor</a></li>
-                        <li><a href="#" target="_blank" rel="noopener noreferrer">Program</a></li>
+                        <li>
+                            <a href="https://www.holbertonschool.fr/programme/bachelor-ai-augmented-software-engineering" target="_blank" rel="noopener noreferrer">
+                                Bachelor
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.holbertonschool.fr/programme/fullstack-ai-augmented-developper" target="_blank" rel="noopener noreferrer">
+                                Program
+                            </a>
+                        </li>
                     </ul>
                 </div>
+            </div>
+
+            <div className="max-w-6xl mx-auto mt-12 pt-6 border-t border-slate-800 flex flex-col md:flex-row md:justify-between text-sm text-slate-400">
+                <p>
+                    © {new Date().getFullYear()}{" "}
+                    <a
+                        href="https://github.com/nobulp"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        nobulp
+                    </a>
+                </p>
+
+                <p>
+                    Built for the Holberton School Front-end Frameworks curriculum.
+                </p>
             </div>
         </footer>
     )

@@ -58,12 +58,12 @@ function Contact() {
             <div className="flex flex-col md:flex-row justify-center items-center gap-4 mt-12">
                 <Button
                     text="Enroll at Holberton School →"
-                    href="#"
+                    href="https://www.holbertonschool.fr/admission"
                 />
 
                 <Button
                     text="Need more information?"
-                    href="#"
+                    href="https://www.holbertonschool.fr/contact"
                     variant="secondary"
                 />
             </div>

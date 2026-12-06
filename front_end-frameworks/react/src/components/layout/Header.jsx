@@ -16,6 +16,7 @@ function Header() {
 
             <Button
                 text="Enroll now"
+                href="https://www.holbertonschool.fr/admission"
                 variant="header"
                 className="ml-6 whitespace-nowrap"
             />

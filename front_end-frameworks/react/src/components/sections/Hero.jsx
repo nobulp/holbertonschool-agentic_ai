@@ -23,12 +23,12 @@ function Hero() {
             <div className="flex flex-col md:flex-row justify-center items-center gap-4 mt-12">
                 <Button
                     text="Start learning with Holberton School →"
-                    href="#"
+                    href="https://www.holbertonschool.fr/"
                 />
 
                 <Button
                     text="Methodology"
-                    href="#"
+                    href="https://www.holbertonschool.fr/methodologie"
                     variant="secondary"
                 />
             </div>
