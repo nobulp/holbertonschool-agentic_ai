@@ -4,7 +4,7 @@ import SectionTitle from "../ui/SectionTitle";
 
 function About() {
     return (
-        <section id="about-section" className="text-center pt-36 pb-24">
+        <section id="about-section" className="text-center py-24 max-w-6xl mx-auto px-6">
             <SectionBadge text="✦ What is Agentic AI? ✦" />
 
             <SectionTitle
