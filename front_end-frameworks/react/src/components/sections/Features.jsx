@@ -1,5 +1,5 @@
-import features from "../data/features.js";
-import FeatureCard from "../components/FeatureCard.jsx";
+import features from "../../data/features.js";
+import FeatureCard from "../cards/FeatureCard.jsx";
 
 function Features() {
     return (

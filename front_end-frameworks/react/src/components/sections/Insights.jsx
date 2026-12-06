@@ -1,6 +1,8 @@
-import { getInsights } from "../services/insightsService.js";
+import { getInsights } from "../../services/insightsService.js";
 import { useState, useEffect } from "react";
-import InsightCard from "../components/InsightCard.jsx";
+import InsightCard from "../cards/InsightCard.jsx";
+import SectionBadge from "../ui/SectionBadge";
+import SectionTitle from "../ui/SectionTitle";
 
 function Insights() {
     const [insights, setInsights] = useState([]);
@@ -19,8 +21,12 @@ function Insights() {
     }, []);
     return (
         <section id="insights-section" className="text-center pt-36 pb-24">
-            <span className="inline-flex items-center rounded-full border border-violet-500/30 bg-violet-500/10 text-violet-300 text-sm px-4 py-2 mb-6">✦ Insights ✦</span>
-            <h2 className="text-5xl md:text-7xl font-black tracking-tight leading-none">Explore Agentic AI<span className="text-violet-300 block">Through real-world scenes </span></h2>
+            <SectionBadge text="✦ Insights ✦" />
+            <SectionTitle
+                title="Explore Agentic AI"
+                highlight="Through real-world scenes"
+                highlightClassName="block"
+            />
             {error && (
                 <p className="text-red-500 mt-8">{error}</p>
             )}
