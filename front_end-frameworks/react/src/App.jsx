@@ -8,15 +8,19 @@ import Footer from "./components/layout/Footer";
 
 function App() {
   return (
-    <main className="bg-slate-950 text-white min-h-screen flex flex-col items-center justify-center gap-8 p-4">
+    <div className="bg-black text-white min-h-screen">
       <Header />
-      <Hero />
-      <About />
-      <Features />
-      <Insights />
-      <Contact />
+
+      <main>
+        <Hero />
+        <About />
+        <Features />
+        <Insights />
+        <Contact />
+      </main>
+
       <Footer />
-    </main>
+    </div>
   )
 }
 

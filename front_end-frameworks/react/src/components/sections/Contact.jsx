@@ -45,7 +45,7 @@ function Contact() {
     }
 
     return (
-        <section id="contact-section" className="text-center pt-36 pb-24">
+        <section id="contact-section" className="gradient-background text-center py-24 px-6">
 
             <SectionBadge text="✦ Start your AI journey ✦" />
 
