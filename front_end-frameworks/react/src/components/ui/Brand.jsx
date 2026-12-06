@@ -3,10 +3,11 @@ import { BrainCircuit } from "lucide-react";
 function Brand() {
     return (
         <div className="flex items-center gap-2">
-            <span className="px-2 md:px-4 py-2 font-semibold rounded-md bg-violet-500 shadow-lg shadow-violet-500/40">
-                <BrainCircuit aria-hidden="true" />
+            <span className="w-8 h-8 flex items-center justify-center rounded-lg bg-violet-500 shadow-lg shadow-violet-500/40">
+                <BrainCircuit size={20} aria-hidden="true" />
             </span>
-            <span className="text-lg md:text-2xl font-bold">
+
+            <span className="text-base font-bold whitespace-nowrap">
                 Agentic AI
             </span>
         </div>
