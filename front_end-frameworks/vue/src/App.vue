@@ -1,17 +1,25 @@
 <script setup>
-import { BrainCircuit } from "lucide-vue-next";
+import Header from "./components/layout/Header.vue";
+import Hero from "./components/sections/Hero.vue";
+import About from "./components/sections/About.vue";
+import Features from "./components/sections/Features.vue";
+import Insights from "./components/sections/Insights.vue";
+import Contact from "./components/sections/Contact.vue";
+import Footer from "./components/layout/Footer.vue";
 </script>
 
 <template>
-    <main class="min-h-screen bg-black text-white flex flex-col items-center justify-center gap-4">
-        <BrainCircuit class="text-violet-500" :size="48" />
+    <div class="bg-black text-white min-h-screen">
+        <Header />
 
-        <h1 class="text-4xl font-bold">
-            Agentic AI
-        </h1>
+        <main>
+            <Hero />
+            <About />
+            <Features />
+            <Insights />
+            <Contact />
+        </main>
 
-        <h2 class="text-xl text-slate-400">
-            Vue.js application
-        </h2>
-    </main>
+        <Footer />
+    </div>
 </template>
