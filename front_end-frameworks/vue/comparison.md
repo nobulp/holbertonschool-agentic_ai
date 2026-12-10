@@ -160,7 +160,7 @@ In a template, a camelCase prop can be written in kebab-case. `Hero.vue` passes 
 
 ### Similarities and differences
 
-In both frameworks, data flows from the parent to the child, and the child does not modify the props it receives. Both can pass strings, numbers, booleans and even components, as shown by the `icon` prop of `FeatureCard`.
+In both frameworks, data flows from the parent to the child. None of the components of the project modifies the props it receives, which is the expected practice with both frameworks. Props can carry strings, numbers, booleans and even components, as shown by the `icon` prop of `FeatureCard`.
 
 The main difference is validation. Vue checks the declared types and shows a warning in the console during development if a value is wrong or missing. The React project uses neither TypeScript nor PropTypes, so no such check exists.
 
@@ -226,7 +226,7 @@ A `ref` is read and written with `.value` in the script, for example `sending.va
 
 In both versions, changing the state updates the interface without manual DOM manipulation. The state is local to the component that needs it.
 
-The way to update it is different. React expects a new value through the setter function, and the component function runs again. Vue lets the code modify the reactive value directly, tracks which parts of the interface depend on it and updates them. The `<script setup>` code itself runs only once for each component instance. This is also why a `computed` value is cached until one of its dependencies changes.
+The way to update it is different. React expects a new value through the setter function, and the component function runs again. Vue lets the code modify the reactive value directly, tracks which parts of the interface depend on it and updates them. The `<script setup>` code itself runs only once for each component instance. A `computed` value is also cached until one of its dependencies changes.
 
 Neither project uses a global state solution such as React Context, Redux or Pinia. The application is small and no state is shared between sections.
 
@@ -408,7 +408,7 @@ The same technique lets `SectionTitle` render an `h1` in the Hero section and an
 
 ### Similarities and differences
 
-Both frameworks need a unique `key` on list items to identify them between updates. The same keys are used in both versions: `step.number` in About, `feature.title` in Features and `insight.title` in Insights. React writes the loop as a JavaScript expression, while Vue attaches it to the repeated element.
+Both frameworks use a `key` to identify the items of a list between updates. In the React and Vue.js implementations of this project, each rendered list uses a unique value from the data as its key: `step.number` in About, `feature.title` in Features and `insight.title` in Insights. React writes the loop as a JavaScript expression, while Vue attaches it to the repeated element.
 
 ## 8. Forms
 
@@ -447,13 +447,13 @@ formData.message = "";
 
 ### Similarities and differences
 
-The validation rules are identical: at least 2 characters for the name, an `@` and a `.` in the email address, and at least 10 characters for the message. The focus border of each field is violet when the value is valid and red when it is not. The submit button is disabled while the form is invalid or sending. The feedback paragraph uses `aria-live="polite"` so that screen readers can announce changes.
+The validation rules are identical: at least 2 characters for the name, an `@` and a `.` in the email address, and at least 10 characters for the message. The class of each field changes the border color shown when the field has focus: violet when the value is valid and red when it is not. The submit button is disabled while the form is invalid or sending. The feedback paragraph uses `aria-live="polite"` so that screen readers can announce changes.
 
 The difference is mainly the amount of code. `v-model` replaces the `value` and `onChange` pair. React makes each update explicit, which is longer but shows clearly how the data changes. Neither project uses a form or validation library.
 
 ## 9. Events
 
-The only custom event handler in the application is the form submission, together with the input updates described above.
+The only event handler written by hand for the whole page is the form submission. React also writes an `onChange` handler for each input, as described in the previous section, while Vue handles the input updates with `v-model`.
 
 ### React event handling
 
@@ -558,16 +558,22 @@ I used ChatGPT as a learning assistant to understand the concepts of both framew
 
 The migration preserved the design, the content, the general organization and the features of the React application. The component structure could be transferred almost one to one, and the Tailwind classes were kept. Static `className` attributes became `class`, and conditional class strings became `:class` bindings.
 
-I checked the design, the responsive layout, the navigation, the form and the other features manually. I also verified ESLint, the production build and the GitHub Pages deployment.
+### Verification
+
+The checks done on the Vue.js version are of three different kinds.
+
+- Functional checks: I tested the design, the responsive layout, the navigation, the form and the other features manually in the local application.
+- Automatic checks: I ran ESLint and the production build, and I deployed the application to GitHub Pages.
+- Code analysis: while writing this analysis, the code excerpts were compared with the source files of both projects.
 
 ### What required manual corrections
 
-I reviewed the Vue source code after the migration and found that it did not require any manual correction. The difficulty I met was related to the working environment and not to the code itself.
+No manual correction of the Vue source code was needed after the migration. The difficulty I met was related to the working environment and not to the code itself.
 
-The migration was first carried out in a cloud environment. The changes made by Claude Code did not appear in VS Code because the files were modified on a remote machine. After a commit and a push from that environment, I retrieved the changes locally with Git.
+The migration was first carried out in a cloud environment. The changes made by Claude Code did not appear in VS Code because the files were modified on a remote machine. After a commit and a push from that environment, I retrieved the changes locally with Git. Git is the method I used in this project, and it is not the only possible way to transfer files between two environments.
 
 ### Lessons learned
 
-A cloud environment and a local computer each have their own copy of the files. Git is what synchronizes them, so a change is only available locally after it has been committed, pushed and pulled.
+In this project, the cloud environment and my local computer had separate copies of the files. With Git, a change made in the cloud became available locally only after it was committed, pushed and retrieved.
 
 The migration shows how React concepts map to Vue concepts in this application: `useState` corresponds to `ref` and `reactive`, `useEffect` to `onMounted`, `map` to `v-for`, and controlled inputs to `v-model`. These are not exact equivalents, as explained in the previous sections.
