@@ -6,15 +6,25 @@ Agentic AI is a responsive landing page developed as part of the Front-end Frame
 
 The website introduces autonomous AI agents, explains how they work and presents their main features through different sections.
 
-The main objective of this project is to learn how to build a modern React application using reusable components and Tailwind CSS.
+The project explores three modern frontend frameworks: React, Vue.js and Svelte. Each implementation aims to preserve the same design, structure, functionality and user experience while using the specific syntax and architecture of each framework.
+
+## Frameworks
+
+| Framework | Purpose | Status |
+| --- | --- | --- |
+| React | Original application | Completed |
+| Vue.js | First framework migration | Completed |
+| Svelte | Second framework migration | In progress |
 
 ## Technologies Used
 
 - React
+- Vue.js
+- Svelte
 - JavaScript (ES6+)
 - Vite
 - Tailwind CSS
-- Lucide React
+- Lucide React, Lucide Vue and Lucide Svelte
 - Bootstrap Icons
 - ESLint
 - Git and GitHub Pages
@@ -32,37 +42,52 @@ The main objective of this project is to learn how to build a modern React appli
 ## Project Structure
 
 ```text
-react/
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   │   ├── cards/
-│   │   ├── layout/
-│   │   ├── sections/
-│   │   └── ui/
-│   ├── data/
-│   ├── services/
-│   ├── App.jsx
-│   ├── global.css
-│   └── main.jsx
-├── index.html
-├── package.json
-└── vite.config.js
+holbertonschool-agentic_ai/
+├── front_end-frameworks/
+│   ├── react/
+│   ├── vue/
+│   └── svelte/
+└── README.md
 ```
+
+Each framework has its own source files, dependencies, configuration and build process.
 
 ## Learning Objectives
 
-- Create and organize reusable React components.
+- Create and organize reusable components.
+- Understand component architecture and data flow.
 - Pass data between components using props.
-- Manage state with `useState`.
-- Handle side effects with `useEffect`.
+- Manage state and reactive rendering.
+- Understand component lifecycle management.
+- Handle user interactions and form validation.
 - Work with asynchronous functions and error handling.
-- Build controlled forms with validation.
 - Create responsive layouts using Tailwind CSS.
-- Deploy a React application on GitHub Pages.
+- Compare React, Vue.js and Svelte implementations.
+- Migrate an application between frontend frameworks.
+- Build and deploy applications using GitHub Pages.
+
+## Framework Comparison
+
+| Concept | React | Vue.js | Svelte |
+| --- | --- | --- | --- |
+| Component files | `.jsx` | `.vue` | `.svelte` |
+| Template syntax | JSX | Vue templates | Svelte templates |
+| Reactive state | `useState()` | `ref()` | `$state()` |
+| Props | Function parameters | `defineProps()` | `$props()` |
+| Initialization | `useEffect()` | `onMounted()` | `onMount()` |
+| Conditional rendering | `&&` / ternary | `v-if` | `{#if}` |
+| List rendering | `.map()` | `v-for` | `{#each}` |
+| Form binding | `value` / `onChange` | `v-model` | `bind:value` |
 
 ## Installation
+
+Navigate to the desired framework directory:
+
+```bash
+cd front_end-frameworks/react
+```
+
+Replace `react` with `vue` or `svelte` to run another implementation.
 
 Install the dependencies:
 
@@ -94,19 +119,27 @@ Build the application for production:
 npm run build
 ```
 
+Preview the production build:
+
+```bash
+npm run preview
+```
+
 ## Deployment
 
-Deploy the application on GitHub Pages:
+Deploy the selected application on GitHub Pages:
 
 ```bash
 npm run deploy
 ```
 
-The React application is deployed in a dedicated subfolder to avoid conflicts with future Vue and Svelte projects.
+Each framework is deployed in a dedicated subfolder to prevent conflicts between implementations.
 
-## Live Demo
+## Live Demos
 
-[Agentic AI - Live Website](https://nobulp.github.io/holbertonschool-agentic_ai/front_end-frameworks/react/)
+- [Agentic AI - React](https://nobulp.github.io/holbertonschool-agentic_ai/front_end-frameworks/react/)
+- [Agentic AI - Vue.js](https://nobulp.github.io/holbertonschool-agentic_ai/front_end-frameworks/vue/)
+- Agentic AI - Svelte (coming soon)
 
 ## Author
 
