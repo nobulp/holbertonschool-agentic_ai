@@ -1,43 +1,137 @@
-# Svelte + Vite
+# Agentic AI - Svelte
 
-This template should help get you started developing with Svelte in Vite.
+## Description
 
-## Recommended IDE Setup
+Agentic AI is a responsive landing page developed as part of the Front-end Frameworks curriculum at Holberton School.
 
-[VS Code](https://code.visualstudio.com/) + [Svelte](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode).
+The website introduces autonomous AI agents, explains how they work and presents their main features through different sections.
 
-## Need an official Svelte framework?
+This version is a migration of the React application to Svelte 5. It keeps the same content, design, architecture and features as the React and Vue.js versions.
 
-Check out [SvelteKit](https://github.com/sveltejs/kit#readme), which is also powered by Vite. Deploy anywhere with its serverless-first approach and adapt to various platforms, with out of the box support for TypeScript, SCSS, and Less, and easily-added support for mdsvex, GraphQL, PostCSS, Tailwind CSS, and more.
+## Technologies Used
 
-## Technical considerations
+- Svelte 5
+- JavaScript (ES6+)
+- Vite
+- Tailwind CSS
+- Lucide Svelte (`@lucide/svelte`)
+- Bootstrap Icons
+- ESLint
+- Git and GitHub Pages
 
-**Why use this over SvelteKit?**
+## Website Sections
 
-- It brings its own routing solution which might not be preferable for some users.
-- It is first and foremost a framework that just happens to use Vite under the hood, not a Vite app.
+- **Header:** Navigation and external links.
+- **Hero:** Introduction and key statistics.
+- **About:** Explanation of how AI agents work.
+- **Features:** Presentation of the main capabilities.
+- **Insights:** Dynamic gallery with images and descriptions.
+- **Contact:** Form with input validation and simulated submission.
+- **Footer:** Additional links and social media.
 
-This template contains as little as possible to get started with Vite + Svelte, while taking into account the developer experience with regards to HMR and intellisense. It demonstrates capabilities on par with the other `create-vite` templates and is a good starting point for beginners dipping their toes into a Vite + Svelte project.
+## Project Structure
 
-Should you later need the extended capabilities and extensibility provided by SvelteKit, the template has been structured similarly to SvelteKit so that it is easy to migrate.
-
-**Why include `.vscode/extensions.json`?**
-
-Other templates indirectly recommend extensions via the README, but this file allows VS Code to prompt the user to install the recommended extension upon opening the project.
-
-**Why enable `checkJs` in the JS template?**
-
-It is likely that most cases of changing variable types in runtime are likely to be accidental, rather than deliberate. This provides advanced typechecking out of the box. Should you like to take advantage of the dynamically-typed nature of JavaScript, it is trivial to change the configuration.
-
-**Why is HMR not preserving my local component state?**
-
-HMR state preservation comes with a number of gotchas! It has been disabled by default in both `svelte-hmr` and `@sveltejs/vite-plugin-svelte` due to its often surprising behavior. You can read the details [here](https://github.com/sveltejs/svelte-hmr/tree/master/packages/svelte-hmr#preservation-of-local-state).
-
-If you have state that's important to retain within a component, consider creating an external store which would not be replaced by HMR.
-
-```js
-// store.js
-// An extremely simple external store
-import { writable } from 'svelte/store'
-export default writable(0)
+```text
+svelte/
+├── public/
+├── src/
+│   ├── assets/
+│   │   └── images/
+│   ├── components/
+│   │   ├── cards/
+│   │   ├── layout/
+│   │   ├── sections/
+│   │   └── ui/
+│   ├── data/
+│   ├── services/
+│   ├── App.svelte
+│   ├── global.css
+│   └── main.js
+├── index.html
+├── package.json
+├── eslint.config.js
+└── vite.config.js
 ```
+
+## React to Svelte Equivalences
+
+| React | Svelte |
+|---|---|
+| `App.jsx`, `main.jsx` | `App.svelte`, `main.js` |
+| JSX | Svelte templates |
+| `className`, `htmlFor` | `class`, `for` |
+| Props | `$props()` |
+| `useState()` | `$state()` |
+| Derived values | `$derived()` |
+| `useEffect()` on mount | `onMount()` |
+| `.map()` | `{#each}` |
+| Conditional rendering | `{#if}`, `{:else}` |
+| Controlled inputs | `bind:value` |
+
+## Learning Objectives
+
+- Create and organize reusable Svelte components.
+- Pass data between components using `$props()`.
+- Manage state with `$state()` and derived values with `$derived()`.
+- Run code when a component is mounted with `onMount()`.
+- Render lists and conditions with `{#each}` and `{#if}`.
+- Build forms with `bind:value` and validation.
+- Create responsive layouts using Tailwind CSS.
+- Deploy a Svelte application on GitHub Pages.
+
+## Installation
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application is available at:
+
+http://localhost:3000
+
+## Code Quality
+
+Check the code with ESLint:
+
+```bash
+npm run lint
+```
+
+Run the lint check and the production build together:
+
+```bash
+npm run test
+```
+
+Build the application for production:
+
+```bash
+npm run build
+```
+
+## Deployment
+
+Deploy the application on GitHub Pages:
+
+```bash
+npm run deploy
+```
+
+The Svelte application is deployed in a dedicated subfolder, so it does not overwrite the React and Vue.js versions.
+
+## Live Demo
+
+[Agentic AI - Live Website](https://nobulp.github.io/holbertonschool-agentic_ai/front_end-frameworks/svelte/)
+
+## Author
+
+- [Nobulp](https://github.com/nobulp)
+- Holberton School
